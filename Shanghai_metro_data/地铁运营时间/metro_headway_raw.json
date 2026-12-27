@@ -1,0 +1,8477 @@
+{
+ "headway": [
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周四",
+   "cells": [
+    "",
+    "",
+    "莘庄～富锦路",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "莘庄～富锦路",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周四",
+   "cells": [
+    "早高峰",
+    "7:00～9:00",
+    "平均2分30秒",
+    ""
+   ],
+   "interval_min_sec": [
+    150,
+    150
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:00～9:00",
+   "cell2": "平均2分30秒",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周四",
+   "cells": [
+    "平峰",
+    "9:00～17:00",
+    "平均5分",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "平峰",
+   "cell1": "9:00～17:00",
+   "cell2": "平均5分",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周四",
+   "cells": [
+    "晚高峰",
+    "17:00～19:00",
+    "平均3分",
+    ""
+   ],
+   "interval_min_sec": [
+    180,
+    180
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～19:00",
+   "cell2": "平均3分",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周四",
+   "cells": [
+    "其余时段",
+    "",
+    "4分 ～9分",
+    ""
+   ],
+   "interval_min_sec": [
+    240,
+    540
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "4分 ～9分",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周五",
+   "cells": [
+    "",
+    "",
+    "莘庄～富锦路",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "莘庄～富锦路",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周五",
+   "cells": [
+    "早高峰",
+    "7:00～9:00",
+    "平均2分30秒",
+    ""
+   ],
+   "interval_min_sec": [
+    150,
+    150
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:00～9:00",
+   "cell2": "平均2分30秒",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周五",
+   "cells": [
+    "平峰",
+    "9:00～15:00",
+    "平均5分",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "平峰",
+   "cell1": "9:00～15:00",
+   "cell2": "平均5分",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周五",
+   "cells": [
+    "晚高峰",
+    "15:00～19:00",
+    "平均3分",
+    ""
+   ],
+   "interval_min_sec": [
+    180,
+    180
+   ],
+   "cell0": "晚高峰",
+   "cell1": "15:00～19:00",
+   "cell2": "平均3分",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周五",
+   "cells": [
+    "其余时段",
+    "",
+    "4分 ～ 9分",
+    ""
+   ],
+   "interval_min_sec": [
+    240,
+    540
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "4分 ～ 9分",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "",
+    "",
+    "莘庄～富锦路",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "莘庄～富锦路",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "高峰时段",
+    "9:00～20:00",
+    "平均4分",
+    ""
+   ],
+   "interval_min_sec": [
+    240,
+    240
+   ],
+   "cell0": "高峰时段",
+   "cell1": "9:00～20:00",
+   "cell2": "平均4分",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "其余时段",
+    "",
+    "6分～12分",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    720
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "6分～12分",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "",
+    "",
+    "莘庄～富锦路",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "莘庄～富锦路",
+   "cell3": ""
+  },
+  {
+   "line": 1,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    },
+    "1": {
+     "score": 3.0,
+     "range_hits": [
+      "莘庄～富锦路"
+     ],
+     "single_hits": [
+      "富锦路",
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "延时运营",
+    "22:30～运营结束",
+    "10分～15分",
+    ""
+   ],
+   "interval_min_sec": [
+    600,
+    900
+   ],
+   "cell0": "延时运营",
+   "cell1": "22:30～运营结束",
+   "cell2": "10分～15分",
+   "cell3": ""
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "蟠祥路·国家会计学院站～淞虹路",
+    "淞虹路～广兰路",
+    "广兰路～浦东1号2号航站楼"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "蟠祥路·国家会计学院站～淞虹路",
+   "cell3": "淞虹路～广兰路",
+   "cell4": "广兰路～浦东1号2号航站楼"
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "早高峰",
+    "7:30～ 10:00",
+    "平均3分45秒",
+    "平均2分30秒",
+    "平均3分45秒"
+   ],
+   "interval_min_sec": [
+    225,
+    225
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:30～ 10:00",
+   "cell2": "平均3分45秒",
+   "cell3": "平均2分30秒",
+   "cell4": "平均3分45秒"
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "平峰",
+    "10:00～17:00",
+    "平均5分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "平峰",
+   "cell1": "10:00～17:00",
+   "cell2": "平均5分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "晚高峰",
+    "17:00～20:30",
+    "平均4分30秒",
+    "平均3分",
+    "平均4分30秒"
+   ],
+   "interval_min_sec": [
+    270,
+    270
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～20:30",
+   "cell2": "平均4分30秒",
+   "cell3": "平均3分",
+   "cell4": "平均4分30秒"
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "其他时段",
+    "",
+    "5分～10分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    600
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "5分～10分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "",
+    "",
+    "蟠祥路·国家会计学院站～浦东1号2号航站楼",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "蟠祥路·国家会计学院站～浦东1号2号航站楼",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "高峰时段",
+    "8:30～20:30",
+    "平均4分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    240,
+    240
+   ],
+   "cell0": "高峰时段",
+   "cell1": "8:30～20:30",
+   "cell2": "平均4分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "其他时段",
+    "",
+    "5分～10分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    600
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "5分～10分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "",
+    "",
+    "广兰路～徐泾东",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "广兰路～徐泾东",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 2,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 3.0,
+     "range_hits": [
+      "淞虹路～广兰路"
+     ],
+     "single_hits": [
+      "广兰路",
+      "淞虹路"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "浦东1号2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "延时运营",
+    "23:00～运营结束",
+    "10分～20分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    600,
+    1200
+   ],
+   "cell0": "延时运营",
+   "cell1": "23:00～运营结束",
+   "cell2": "10分～20分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 3,
+   "line_source": "score",
+   "line_scores": {
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 5.5,
+     "range_hits": [
+      "上海南～长江南路",
+      "长江南路～江杨北路"
+     ],
+     "single_hits": [
+      "上海南",
+      "江杨北路",
+      "长江南路"
+     ]
+    },
+    "15": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往江杨北路方向：平均6分40秒",
+    ""
+   ],
+   "interval_min_sec": [
+    400,
+    400
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往江杨北路方向：平均6分40秒",
+   "cell3": ""
+  },
+  {
+   "line": 3,
+   "line_source": "score",
+   "line_scores": {
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 5.5,
+     "range_hits": [
+      "上海南～长江南路",
+      "长江南路～江杨北路"
+     ],
+     "single_hits": [
+      "上海南",
+      "江杨北路",
+      "长江南路"
+     ]
+    },
+    "15": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往上海南站方向：平均4分",
+    ""
+   ],
+   "interval_min_sec": [
+    240,
+    240
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往上海南站方向：平均4分",
+   "cell3": ""
+  },
+  {
+   "line": 3,
+   "line_source": "score",
+   "line_scores": {
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 5.5,
+     "range_hits": [
+      "上海南～长江南路",
+      "长江南路～江杨北路"
+     ],
+     "single_hits": [
+      "上海南",
+      "江杨北路",
+      "长江南路"
+     ]
+    },
+    "15": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "平峰",
+    "9:30～17:00",
+    "平均8分",
+    ""
+   ],
+   "interval_min_sec": [
+    480,
+    480
+   ],
+   "cell0": "平峰",
+   "cell1": "9:30～17:00",
+   "cell2": "平均8分",
+   "cell3": ""
+  },
+  {
+   "line": 3,
+   "line_source": "score",
+   "line_scores": {
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 5.5,
+     "range_hits": [
+      "上海南～长江南路",
+      "长江南路～江杨北路"
+     ],
+     "single_hits": [
+      "上海南",
+      "江杨北路",
+      "长江南路"
+     ]
+    },
+    "15": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "晚高峰",
+    "17:00～19:30",
+    "平均5分",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～19:30",
+   "cell2": "平均5分",
+   "cell3": ""
+  },
+  {
+   "line": 3,
+   "line_source": "score",
+   "line_scores": {
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 5.5,
+     "range_hits": [
+      "上海南～长江南路",
+      "长江南路～江杨北路"
+     ],
+     "single_hits": [
+      "上海南",
+      "江杨北路",
+      "长江南路"
+     ]
+    },
+    "15": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其他时段",
+    "",
+    "8分～10分",
+    ""
+   ],
+   "interval_min_sec": [
+    480,
+    600
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "8分～10分",
+   "cell3": ""
+  },
+  {
+   "line": 3,
+   "line_source": "score",
+   "line_scores": {
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 5.5,
+     "range_hits": [
+      "上海南～长江南路",
+      "长江南路～江杨北路"
+     ],
+     "single_hits": [
+      "上海南",
+      "江杨北路",
+      "长江南路"
+     ]
+    },
+    "15": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "上海南站～长江南路",
+    "长江南路～江杨北路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "上海南站～长江南路",
+   "cell3": "长江南路～江杨北路"
+  },
+  {
+   "line": 3,
+   "line_source": "score",
+   "line_scores": {
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 5.5,
+     "range_hits": [
+      "上海南～长江南路",
+      "长江南路～江杨北路"
+     ],
+     "single_hits": [
+      "上海南",
+      "江杨北路",
+      "长江南路"
+     ]
+    },
+    "15": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "高峰时段",
+    "8:00～20:00",
+    "平均6分30秒",
+    "平均13分"
+   ],
+   "interval_min_sec": [
+    780,
+    780
+   ],
+   "cell0": "高峰时段",
+   "cell1": "8:00～20:00",
+   "cell2": "平均6分30秒",
+   "cell3": "平均13分"
+  },
+  {
+   "line": 3,
+   "line_source": "score",
+   "line_scores": {
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 5.5,
+     "range_hits": [
+      "上海南～长江南路",
+      "长江南路～江杨北路"
+     ],
+     "single_hits": [
+      "上海南",
+      "江杨北路",
+      "长江南路"
+     ]
+    },
+    "15": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海南"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "其他时段",
+    "",
+    "7分～10分",
+    "7分～14分"
+   ],
+   "interval_min_sec": [
+    420,
+    840
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "7分～10分",
+   "cell3": "7分～14分"
+  },
+  {
+   "line": 4,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "9": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道",
+      "宜山路"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "3": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "宜山路"
+     ]
+    },
+    "4": {
+     "score": 1.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "世纪大道",
+      "宜山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "内圈（宜山路－上海火车站－世纪大道－宜山路）",
+    "外圈（宜山路－世纪大道－上海火车站－宜山路）"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "内圈（宜山路－上海火车站－世纪大道－宜山路）",
+   "cell3": "外圈（宜山路－世纪大道－上海火车站－宜山路）"
+  },
+  {
+   "line": 4,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "9": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道",
+      "宜山路"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "3": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "宜山路"
+     ]
+    },
+    "4": {
+     "score": 1.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "世纪大道",
+      "宜山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "早高峰",
+    "7:30～9:00",
+    "平均4分",
+    "平均6分40秒"
+   ],
+   "interval_min_sec": [
+    400,
+    400
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:30～9:00",
+   "cell2": "平均4分",
+   "cell3": "平均6分40秒"
+  },
+  {
+   "line": 4,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "9": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道",
+      "宜山路"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "3": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "宜山路"
+     ]
+    },
+    "4": {
+     "score": 1.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "世纪大道",
+      "宜山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "平峰",
+    "9:00～17:00",
+    "平均8分",
+    ""
+   ],
+   "interval_min_sec": [
+    480,
+    480
+   ],
+   "cell0": "平峰",
+   "cell1": "9:00～17:00",
+   "cell2": "平均8分",
+   "cell3": ""
+  },
+  {
+   "line": 4,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "9": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道",
+      "宜山路"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "3": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "宜山路"
+     ]
+    },
+    "4": {
+     "score": 1.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "世纪大道",
+      "宜山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "晚高峰",
+    "17:00～19:30",
+    "平均5分",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～19:30",
+   "cell2": "平均5分",
+   "cell3": ""
+  },
+  {
+   "line": 4,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "9": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道",
+      "宜山路"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "3": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "宜山路"
+     ]
+    },
+    "4": {
+     "score": 1.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "世纪大道",
+      "宜山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其他时段",
+    "",
+    "7分～15分",
+    ""
+   ],
+   "interval_min_sec": [
+    420,
+    900
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "7分～15分",
+   "cell3": ""
+  },
+  {
+   "line": 4,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "9": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道",
+      "宜山路"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "3": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "宜山路"
+     ]
+    },
+    "4": {
+     "score": 1.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "世纪大道",
+      "宜山路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "内圈（宜山路－上海火车站－世纪大道－宜山路）",
+    "外圈（宜山路－世纪大道－上海火车站－宜山路）"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "内圈（宜山路－上海火车站－世纪大道－宜山路）",
+   "cell3": "外圈（宜山路－世纪大道－上海火车站－宜山路）"
+  },
+  {
+   "line": 4,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "9": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道",
+      "宜山路"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "3": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "宜山路"
+     ]
+    },
+    "4": {
+     "score": 1.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "世纪大道",
+      "宜山路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "高峰时段",
+    "8:00～20:00",
+    "平均6分30秒",
+    ""
+   ],
+   "interval_min_sec": [
+    390,
+    390
+   ],
+   "cell0": "高峰时段",
+   "cell1": "8:00～20:00",
+   "cell2": "平均6分30秒",
+   "cell3": ""
+  },
+  {
+   "line": 4,
+   "line_source": "score",
+   "line_scores": {
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "9": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道",
+      "宜山路"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "世纪大道"
+     ]
+    },
+    "3": {
+     "score": 1.0,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "宜山路"
+     ]
+    },
+    "4": {
+     "score": 1.5,
+     "range_hits": [],
+     "single_hits": [
+      "上海火车",
+      "世纪大道",
+      "宜山路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "其他时段",
+    "",
+    "7分～15分",
+    ""
+   ],
+   "interval_min_sec": [
+    420,
+    900
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "7分～15分",
+   "cell3": ""
+  },
+  {
+   "line": 5,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 8.0,
+     "range_hits": [
+      "东川路～奉贤新城",
+      "东川路～闵行开发区",
+      "莘庄～东川路"
+     ],
+     "single_hits": [
+      "东川路",
+      "奉贤新城",
+      "莘庄",
+      "闵行开发区"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "莘庄～东川路",
+    "东川路～奉贤新城",
+    "东川路～闵行开发区"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "莘庄～东川路",
+   "cell3": "东川路～奉贤新城",
+   "cell4": "东川路～闵行开发区"
+  },
+  {
+   "line": 5,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 8.0,
+     "range_hits": [
+      "东川路～奉贤新城",
+      "东川路～闵行开发区",
+      "莘庄～东川路"
+     ],
+     "single_hits": [
+      "东川路",
+      "奉贤新城",
+      "莘庄",
+      "闵行开发区"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "早高峰",
+    "7:00～9:30",
+    "平均2分30秒",
+    "平均3分45秒",
+    "平均7分30秒"
+   ],
+   "interval_min_sec": [
+    450,
+    450
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:00～9:30",
+   "cell2": "平均2分30秒",
+   "cell3": "平均3分45秒",
+   "cell4": "平均7分30秒"
+  },
+  {
+   "line": 5,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 8.0,
+     "range_hits": [
+      "东川路～奉贤新城",
+      "东川路～闵行开发区",
+      "莘庄～东川路"
+     ],
+     "single_hits": [
+      "东川路",
+      "奉贤新城",
+      "莘庄",
+      "闵行开发区"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "平峰",
+    "9:30～17:00",
+    "平均6分",
+    "平均12分",
+    "平均12分"
+   ],
+   "interval_min_sec": [
+    720,
+    720
+   ],
+   "cell0": "平峰",
+   "cell1": "9:30～17:00",
+   "cell2": "平均6分",
+   "cell3": "平均12分",
+   "cell4": "平均12分"
+  },
+  {
+   "line": 5,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 8.0,
+     "range_hits": [
+      "东川路～奉贤新城",
+      "东川路～闵行开发区",
+      "莘庄～东川路"
+     ],
+     "single_hits": [
+      "东川路",
+      "奉贤新城",
+      "莘庄",
+      "闵行开发区"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "晚高峰",
+    "17:00～20:00",
+    "平均3分",
+    "平均4分30秒",
+    "平均9分"
+   ],
+   "interval_min_sec": [
+    540,
+    540
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～20:00",
+   "cell2": "平均3分",
+   "cell3": "平均4分30秒",
+   "cell4": "平均9分"
+  },
+  {
+   "line": 5,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 8.0,
+     "range_hits": [
+      "东川路～奉贤新城",
+      "东川路～闵行开发区",
+      "莘庄～东川路"
+     ],
+     "single_hits": [
+      "东川路",
+      "奉贤新城",
+      "莘庄",
+      "闵行开发区"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "其余时段",
+    "",
+    "7分30秒～12分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    450,
+    720
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "7分30秒～12分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 5,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 8.0,
+     "range_hits": [
+      "东川路～奉贤新城",
+      "东川路～闵行开发区",
+      "莘庄～东川路"
+     ],
+     "single_hits": [
+      "东川路",
+      "奉贤新城",
+      "莘庄",
+      "闵行开发区"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "",
+    "",
+    "莘庄 ~ 东川路",
+    "东川路 ~ 奉贤新城",
+    "东川路～闵行开发区"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "莘庄 ~ 东川路",
+   "cell3": "东川路 ~ 奉贤新城",
+   "cell4": "东川路～闵行开发区"
+  },
+  {
+   "line": 5,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 8.0,
+     "range_hits": [
+      "东川路～奉贤新城",
+      "东川路～闵行开发区",
+      "莘庄～东川路"
+     ],
+     "single_hits": [
+      "东川路",
+      "奉贤新城",
+      "莘庄",
+      "闵行开发区"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "高峰",
+    "7:00～20:00",
+    "平均4分30秒",
+    "平均9分",
+    "平均9分"
+   ],
+   "interval_min_sec": [
+    540,
+    540
+   ],
+   "cell0": "高峰",
+   "cell1": "7:00～20:00",
+   "cell2": "平均4分30秒",
+   "cell3": "平均9分",
+   "cell4": "平均9分"
+  },
+  {
+   "line": 5,
+   "line_source": "score",
+   "line_scores": {
+    "5": {
+     "score": 8.0,
+     "range_hits": [
+      "东川路～奉贤新城",
+      "东川路～闵行开发区",
+      "莘庄～东川路"
+     ],
+     "single_hits": [
+      "东川路",
+      "奉贤新城",
+      "莘庄",
+      "闵行开发区"
+     ]
+    },
+    "1": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "莘庄"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "其余时段",
+    "",
+    "7分30秒～12分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    450,
+    720
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "7分30秒～12分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 6,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "港城路"
+     ]
+    },
+    "6": {
+     "score": 8.0,
+     "range_hits": [
+      "巨峰路～高青路",
+      "港城路～巨峰路",
+      "高青路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "巨峰路",
+      "港城路",
+      "高青路"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "12": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "港城路～巨峰路",
+    "巨峰路～高青路",
+    "高青路～东方体育中心"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "港城路～巨峰路",
+   "cell3": "巨峰路～高青路",
+   "cell4": "高青路～东方体育中心"
+  },
+  {
+   "line": 6,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "港城路"
+     ]
+    },
+    "6": {
+     "score": 8.0,
+     "range_hits": [
+      "巨峰路～高青路",
+      "港城路～巨峰路",
+      "高青路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "巨峰路",
+      "港城路",
+      "高青路"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "12": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "早高峰",
+    "7:20～9:00",
+    "平均2分",
+    "",
+    "平均4分"
+   ],
+   "interval_min_sec": [
+    240,
+    240
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:20～9:00",
+   "cell2": "平均2分",
+   "cell3": "",
+   "cell4": "平均4分"
+  },
+  {
+   "line": 6,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "港城路"
+     ]
+    },
+    "6": {
+     "score": 8.0,
+     "range_hits": [
+      "巨峰路～高青路",
+      "港城路～巨峰路",
+      "高青路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "巨峰路",
+      "港城路",
+      "高青路"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "12": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "平峰",
+    "9:00～16:30",
+    "平均6分30秒",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    390,
+    390
+   ],
+   "cell0": "平峰",
+   "cell1": "9:00～16:30",
+   "cell2": "平均6分30秒",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 6,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "港城路"
+     ]
+    },
+    "6": {
+     "score": 8.0,
+     "range_hits": [
+      "巨峰路～高青路",
+      "港城路～巨峰路",
+      "高青路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "巨峰路",
+      "港城路",
+      "高青路"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "12": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "晚高峰",
+    "16:30～19:00",
+    "平均3分45秒",
+    "平均2分30秒",
+    "平均3分45秒"
+   ],
+   "interval_min_sec": [
+    225,
+    225
+   ],
+   "cell0": "晚高峰",
+   "cell1": "16:30～19:00",
+   "cell2": "平均3分45秒",
+   "cell3": "平均2分30秒",
+   "cell4": "平均3分45秒"
+  },
+  {
+   "line": 6,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "港城路"
+     ]
+    },
+    "6": {
+     "score": 8.0,
+     "range_hits": [
+      "巨峰路～高青路",
+      "港城路～巨峰路",
+      "高青路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "巨峰路",
+      "港城路",
+      "高青路"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "12": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其余时段",
+    "",
+    "10分～12分",
+    "5分～6分",
+    "10分～12分"
+   ],
+   "interval_min_sec": [
+    600,
+    720
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "10分～12分",
+   "cell3": "5分～6分",
+   "cell4": "10分～12分"
+  },
+  {
+   "line": 6,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "港城路"
+     ]
+    },
+    "6": {
+     "score": 8.0,
+     "range_hits": [
+      "巨峰路～高青路",
+      "港城路～巨峰路",
+      "高青路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "巨峰路",
+      "港城路",
+      "高青路"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "12": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "港城路～巨峰路",
+    "巨峰路～高青路",
+    "高青路～东方体育中心"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "港城路～巨峰路",
+   "cell3": "巨峰路～高青路",
+   "cell4": "高青路～东方体育中心"
+  },
+  {
+   "line": 6,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "港城路"
+     ]
+    },
+    "6": {
+     "score": 8.0,
+     "range_hits": [
+      "巨峰路～高青路",
+      "港城路～巨峰路",
+      "高青路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "巨峰路",
+      "港城路",
+      "高青路"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "12": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "高峰时段",
+    "8:30～20:30",
+    "平均8分",
+    "平均4分",
+    "平均8分"
+   ],
+   "interval_min_sec": [
+    480,
+    480
+   ],
+   "cell0": "高峰时段",
+   "cell1": "8:30～20:30",
+   "cell2": "平均8分",
+   "cell3": "平均4分",
+   "cell4": "平均8分"
+  },
+  {
+   "line": 6,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "港城路"
+     ]
+    },
+    "6": {
+     "score": 8.0,
+     "range_hits": [
+      "巨峰路～高青路",
+      "港城路～巨峰路",
+      "高青路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "巨峰路",
+      "港城路",
+      "高青路"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "12": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "其他时段",
+    "",
+    "10分～12分",
+    "5分～10分",
+    "10分～12分"
+   ],
+   "interval_min_sec": [
+    600,
+    720
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "10分～12分",
+   "cell3": "5分～10分",
+   "cell4": "10分～12分"
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "美兰湖～祁华路",
+    "",
+    "祁华路～杨高南路",
+    "杨高南路～花木路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "美兰湖～祁华路",
+   "cell3": "",
+   "cell4": "祁华路～杨高南路",
+   "cell5": "杨高南路～花木路"
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往祁华路方向：平均3分30秒",
+    "",
+    "往杨高南路方向：平均2分",
+    "往花木路方向：平均4分"
+   ],
+   "interval_min_sec": [
+    240,
+    240
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往祁华路方向：平均3分30秒",
+   "cell3": "",
+   "cell4": "往杨高南路方向：平均2分",
+   "cell5": "往花木路方向：平均4分"
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往美兰湖方向：平均3分30秒",
+    "",
+    "往祁华路方向：平均2分30秒",
+    "往杨高南路方向：平均5分"
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往美兰湖方向：平均3分30秒",
+   "cell3": "",
+   "cell4": "往祁华路方向：平均2分30秒",
+   "cell5": "往杨高南路方向：平均5分"
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "平峰",
+    "9:00 ～ 17:30",
+    "美兰湖～花木路平均7分",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    420,
+    420
+   ],
+   "cell0": "平峰",
+   "cell1": "9:00 ～ 17:30",
+   "cell2": "美兰湖～花木路平均7分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": ""
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "美兰湖～祁华路",
+    "",
+    "祁华路～杨高南路",
+    "杨高南路～花木路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "美兰湖～祁华路",
+   "cell3": "",
+   "cell4": "祁华路～杨高南路",
+   "cell5": "杨高南路～花木路"
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往祁华路方向：平均10分",
+    "",
+    "往花木路方向：平均5分",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往祁华路方向：平均10分",
+   "cell3": "",
+   "cell4": "往花木路方向：平均5分",
+   "cell5": ""
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往美兰湖方向：平均3分30秒",
+    "",
+    "往祁华路方向：平均2分30秒",
+    "往杨高南路方向：平均5分30秒"
+   ],
+   "interval_min_sec": [
+    330,
+    330
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往美兰湖方向：平均3分30秒",
+   "cell3": "",
+   "cell4": "往祁华路方向：平均2分30秒",
+   "cell5": "往杨高南路方向：平均5分30秒"
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其余时段",
+    "",
+    "10分～11分",
+    "",
+    "5分～8分",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    480
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "10分～11分",
+   "cell3": "",
+   "cell4": "5分～8分",
+   "cell5": ""
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "美兰湖～祁华路",
+    "",
+    "祁华路～花木路",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "美兰湖～祁华路",
+   "cell3": "",
+   "cell4": "祁华路～花木路",
+   "cell5": ""
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "高峰时段",
+    "8:00 ～ 20:00",
+    "平均9分",
+    "",
+    "平均6分",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "高峰时段",
+   "cell1": "8:00 ～ 20:00",
+   "cell2": "平均9分",
+   "cell3": "",
+   "cell4": "平均6分",
+   "cell5": ""
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "其他时段",
+    "",
+    "10分～11分",
+    "",
+    "5分～8分",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    480
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "10分～11分",
+   "cell3": "",
+   "cell4": "5分～8分",
+   "cell5": ""
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "祁华路～花木路",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "祁华路～花木路",
+   "cell3": "",
+   "cell4": "",
+   "cell5": ""
+  },
+  {
+   "line": 7,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 10.0,
+     "range_hits": [
+      "杨高南路～花木路",
+      "祁华路～杨高南路",
+      "祁华路～花木路",
+      "美兰湖～祁华路"
+     ],
+     "single_hits": [
+      "杨高南路",
+      "祁华路",
+      "美兰湖",
+      "花木路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "延时运营",
+    "22:30～运营结束",
+    "平均18分",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    1080,
+    1080
+   ],
+   "cell0": "延时运营",
+   "cell1": "22:30～运营结束",
+   "cell2": "平均18分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": ""
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "市光路~延吉中路",
+    "延吉中路～东方体育中心",
+    "东方体育中心～沈杜公路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "市光路~延吉中路",
+   "cell3": "延吉中路～东方体育中心",
+   "cell4": "东方体育中心～沈杜公路"
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "",
+    "往延吉中路方向：平均2分钟",
+    "往东方体育中心方向：平均2分15秒"
+   ],
+   "interval_min_sec": [
+    135,
+    135
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "",
+   "cell3": "往延吉中路方向：平均2分钟",
+   "cell4": "往东方体育中心方向：平均2分15秒"
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "",
+    "往东方体育中心方向：平均2分15秒",
+    "往沈杜公路方向：平均2分30秒"
+   ],
+   "interval_min_sec": [
+    150,
+    150
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "",
+   "cell3": "往东方体育中心方向：平均2分15秒",
+   "cell4": "往沈杜公路方向：平均2分30秒"
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "平峰",
+    "9:20～17:00",
+    "平均8分40秒",
+    "平均4分20秒",
+    "平均8分40秒"
+   ],
+   "interval_min_sec": [
+    520,
+    520
+   ],
+   "cell0": "平峰",
+   "cell1": "9:20～17:00",
+   "cell2": "平均8分40秒",
+   "cell3": "平均4分20秒",
+   "cell4": "平均8分40秒"
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "晚高峰",
+    "17:00～19:20",
+    "平均5分30秒",
+    "平均2分45秒",
+    ""
+   ],
+   "interval_min_sec": [
+    165,
+    165
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～19:20",
+   "cell2": "平均5分30秒",
+   "cell3": "平均2分45秒",
+   "cell4": ""
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其他时段",
+    "",
+    "10分～12分",
+    "5分～6分",
+    "10分～12分"
+   ],
+   "interval_min_sec": [
+    600,
+    720
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "10分～12分",
+   "cell3": "5分～6分",
+   "cell4": "10分～12分"
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "市光路~延吉中路",
+    "延吉中路～东方体育中心",
+    "东方体育中心～沈杜公路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "市光路~延吉中路",
+   "cell3": "延吉中路～东方体育中心",
+   "cell4": "东方体育中心～沈杜公路"
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "高峰时段",
+    "8:00～19:00",
+    "平均5分30秒",
+    "平均3分40秒",
+    "平均5分30秒"
+   ],
+   "interval_min_sec": [
+    330,
+    330
+   ],
+   "cell0": "高峰时段",
+   "cell1": "8:00～19:00",
+   "cell2": "平均5分30秒",
+   "cell3": "平均3分40秒",
+   "cell4": "平均5分30秒"
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "其他时段",
+    "",
+    "10分～12分",
+    "5分～6分",
+    "10分～12分"
+   ],
+   "interval_min_sec": [
+    600,
+    720
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "10分～12分",
+   "cell3": "5分～6分",
+   "cell4": "10分～12分"
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "市光路～沈杜公路",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "市光路～沈杜公路",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 8,
+   "line_source": "score",
+   "line_scores": {
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "东方体育中心"
+     ]
+    },
+    "8": {
+     "score": 10.0,
+     "range_hits": [
+      "东方体育中心～沈杜公路",
+      "市光路～延吉中路",
+      "市光路～沈杜公路",
+      "延吉中路～东方体育中心"
+     ],
+     "single_hits": [
+      "东方体育中心",
+      "市光路",
+      "延吉中路",
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "延时运营",
+    "22:30～运营结束",
+    "10分～15分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    600,
+    900
+   ],
+   "cell0": "延时运营",
+   "cell1": "22:30～运营结束",
+   "cell2": "10分～15分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "上海松江站～佘山",
+    "佘山～金吉路",
+    "金吉路 ～曹路",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "上海松江站～佘山",
+   "cell3": "佘山～金吉路",
+   "cell4": "金吉路 ～曹路",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往佘山方向：平均2分45秒",
+    "往金吉路方向：平均1分50秒",
+    "往曹路方向：平均5分30秒",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    330,
+    330
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往佘山方向：平均2分45秒",
+   "cell3": "往金吉路方向：平均1分50秒",
+   "cell4": "往曹路方向：平均5分30秒",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往上海松江站方向：平均5分钟",
+    "往佘山方向：平均2分30秒",
+    "往金吉路方向：平均5分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往上海松江站方向：平均5分钟",
+   "cell3": "往佘山方向：平均2分30秒",
+   "cell4": "往金吉路方向：平均5分",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "上海松江站～曹路",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "上海松江站～曹路",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "平均6分",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "平均6分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "上海松江站～佘山",
+    "佘山～杨高中路",
+    "杨高中路～曹路",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "上海松江站～佘山",
+   "cell3": "佘山～杨高中路",
+   "cell4": "杨高中路～曹路",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往佘山方向：平均6分",
+    "往杨高中路方向：平均3分",
+    "往曹路方向：平均6分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往佘山方向：平均6分",
+   "cell3": "往杨高中路方向：平均3分",
+   "cell4": "往曹路方向：平均6分",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往上海松江站方向：平均4分05秒",
+    "往佘山方向：平均2分15秒",
+    "往杨高中路方向：平均5分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往上海松江站方向：平均4分05秒",
+   "cell3": "往佘山方向：平均2分15秒",
+   "cell4": "往杨高中路方向：平均5分",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其他时段",
+    "",
+    "其他时段",
+    "",
+    "8分～10分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    480,
+    600
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "其他时段",
+   "cell3": "",
+   "cell4": "8分～10分",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其他时段",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "上海松江站～曹路",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "上海松江站～曹路",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "高峰时段",
+    "8:00～20:00",
+    "平均5分",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "高峰时段",
+   "cell1": "8:00～20:00",
+   "cell2": "平均5分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "其他时段",
+    "",
+    "6分～10分",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    600
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "6分～10分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "佘山～杨高中路",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "佘山～杨高中路",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 9,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 14.5,
+     "range_hits": [
+      "上海松江～佘山",
+      "上海松江～曹路",
+      "佘山～杨高中路",
+      "佘山～金吉路",
+      "杨高中路～曹路",
+      "金吉路～曹路"
+     ],
+     "single_hits": [
+      "上海松江",
+      "佘山",
+      "曹路",
+      "杨高中路",
+      "金吉路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "杨高中路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "延时运营",
+    "22:55～运营结束",
+    "16分～18分",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    960,
+    1080
+   ],
+   "cell0": "延时运营",
+   "cell1": "22:55～运营结束",
+   "cell2": "16分～18分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 10.5,
+     "range_hits": [
+      "江湾体育场～基隆路",
+      "航中路～龙溪路",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "航中路～龙溪路",
+    "虹桥火车站～龙溪路",
+    "龙溪路～江湾体育场",
+    "江湾体育场～基隆路",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "航中路～龙溪路",
+   "cell3": "虹桥火车站～龙溪路",
+   "cell4": "龙溪路～江湾体育场",
+   "cell5": "江湾体育场～基隆路",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 10.5,
+     "range_hits": [
+      "江湾体育场～基隆路",
+      "航中路～龙溪路",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "早高峰时段",
+    "7:30～9:00",
+    "6分45秒 ~ 9分",
+    "3分 ~ 5分",
+    "平均2分30秒",
+    "3分45秒 ~ 6分",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    225,
+    360
+   ],
+   "cell0": "早高峰时段",
+   "cell1": "7:30～9:00",
+   "cell2": "6分45秒 ~ 9分",
+   "cell3": "3分 ~ 5分",
+   "cell4": "平均2分30秒",
+   "cell5": "3分45秒 ~ 6分",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 10.5,
+     "range_hits": [
+      "江湾体育场～基隆路",
+      "航中路～龙溪路",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "平峰时段",
+    "9:00 ~ 17:30",
+    "平均12分",
+    "平均6分",
+    "平均4分",
+    "平均6分钟",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "平峰时段",
+   "cell1": "9:00 ~ 17:30",
+   "cell2": "平均12分",
+   "cell3": "平均6分",
+   "cell4": "平均4分",
+   "cell5": "平均6分钟",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 10.5,
+     "range_hits": [
+      "江湾体育场～基隆路",
+      "航中路～龙溪路",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "晚高峰时段",
+    "17:30～20:00",
+    "平均9分",
+    "平均4分30秒",
+    "平均3分",
+    "平均4分30秒",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    270,
+    270
+   ],
+   "cell0": "晚高峰时段",
+   "cell1": "17:30～20:00",
+   "cell2": "平均9分",
+   "cell3": "平均4分30秒",
+   "cell4": "平均3分",
+   "cell5": "平均4分30秒",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 10.5,
+     "range_hits": [
+      "江湾体育场～基隆路",
+      "航中路～龙溪路",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其余时段",
+    "",
+    "6 分~ 14分",
+    "",
+    "5分 ~ 8分",
+    "6分 ~ 12分",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    720
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "6 分~ 14分",
+   "cell3": "",
+   "cell4": "5分 ~ 8分",
+   "cell5": "6分 ~ 12分",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 15.0,
+     "range_hits": [
+      "新江湾城～基隆路",
+      "江湾体育场～新江湾城",
+      "航中路～龙溪路",
+      "虹桥火车～新江湾城",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "新江湾城",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "航中路～龙溪路",
+    "虹桥火车站～龙溪路",
+    "龙溪路～江湾体育场",
+    "江湾体育场～新江湾城",
+    "新江湾城～基隆路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "航中路～龙溪路",
+   "cell3": "虹桥火车站～龙溪路",
+   "cell4": "龙溪路～江湾体育场",
+   "cell5": "江湾体育场～新江湾城",
+   "cell6": "新江湾城～基隆路"
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 15.0,
+     "range_hits": [
+      "新江湾城～基隆路",
+      "江湾体育场～新江湾城",
+      "航中路～龙溪路",
+      "虹桥火车～新江湾城",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "新江湾城",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "高峰时段",
+    "7:00～22:30",
+    "平均10分",
+    "平均6分",
+    "平均3分45秒",
+    "平均5分",
+    "平均10分"
+   ],
+   "interval_min_sec": [
+    600,
+    600
+   ],
+   "cell0": "高峰时段",
+   "cell1": "7:00～22:30",
+   "cell2": "平均10分",
+   "cell3": "平均6分",
+   "cell4": "平均3分45秒",
+   "cell5": "平均5分",
+   "cell6": "平均10分"
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 15.0,
+     "range_hits": [
+      "新江湾城～基隆路",
+      "江湾体育场～新江湾城",
+      "航中路～龙溪路",
+      "虹桥火车～新江湾城",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "新江湾城",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "其他时段",
+    "",
+    "6分 ~ 14分",
+    "",
+    "5分 ~ 8分",
+    "",
+    "6分 ~ 12分"
+   ],
+   "interval_min_sec": [
+    360,
+    720
+   ],
+   "cell0": "其他时段",
+   "cell1": "",
+   "cell2": "6分 ~ 14分",
+   "cell3": "",
+   "cell4": "5分 ~ 8分",
+   "cell5": "",
+   "cell6": "6分 ~ 12分"
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 15.0,
+     "range_hits": [
+      "新江湾城～基隆路",
+      "江湾体育场～新江湾城",
+      "航中路～龙溪路",
+      "虹桥火车～新江湾城",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "新江湾城",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "虹桥火车站～新江湾城",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "虹桥火车站～新江湾城",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 10,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 15.0,
+     "range_hits": [
+      "新江湾城～基隆路",
+      "江湾体育场～新江湾城",
+      "航中路～龙溪路",
+      "虹桥火车～新江湾城",
+      "虹桥火车～龙溪路",
+      "龙溪路～江湾体育场"
+     ],
+     "single_hits": [
+      "基隆路",
+      "新江湾城",
+      "江湾体育场",
+      "航中路",
+      "虹桥火车",
+      "龙溪路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "延时运营",
+    "22:30～运营结束",
+    "14分 ~ 15分",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    840,
+    900
+   ],
+   "cell0": "延时运营",
+   "cell1": "22:30～运营结束",
+   "cell2": "14分 ~ 15分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "嘉定北～嘉定新城",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "嘉定北～嘉定新城",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "花桥～嘉定新城",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "花桥～嘉定新城",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "往嘉定新城方向：5分～10分",
+    "往南翔方向：平均2分45秒",
+    "往三林方向：平均2分",
+    "往罗山路方向：平均3分",
+    "往迪士尼方向：平均6分"
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往嘉定新城方向：5分～10分",
+   "cell3": "往南翔方向：平均2分45秒",
+   "cell4": "往三林方向：平均2分",
+   "cell5": "往罗山路方向：平均3分",
+   "cell6": "往迪士尼方向：平均6分"
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "往嘉定北/花桥方向：7分30秒~10分",
+    "往嘉定新城方向：平均3分45秒",
+    "往南翔方向：平均2分30秒",
+    "往三林方向：平均3分45秒",
+    "往罗山路方向：平均7分30秒"
+   ],
+   "interval_min_sec": [
+    450,
+    450
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往嘉定北/花桥方向：7分30秒~10分",
+   "cell3": "往嘉定新城方向：平均3分45秒",
+   "cell4": "往南翔方向：平均2分30秒",
+   "cell5": "往三林方向：平均3分45秒",
+   "cell6": "往罗山路方向：平均7分30秒"
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "平峰",
+    "9:00～18:00",
+    "平均12分",
+    "平均6分",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "平峰",
+   "cell1": "9:00～18:00",
+   "cell2": "平均12分",
+   "cell3": "平均6分",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "往嘉定新城方向：平均7分",
+    "往罗山路方向：平均3分30秒",
+    "",
+    "",
+    "往迪士尼方向：平均7分"
+   ],
+   "interval_min_sec": [
+    420,
+    420
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往嘉定新城方向：平均7分",
+   "cell3": "往罗山路方向：平均3分30秒",
+   "cell4": "",
+   "cell5": "",
+   "cell6": "往迪士尼方向：平均7分"
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "往嘉定北/花桥方向：平均6分",
+    "往嘉定新城方向：平均2分30秒",
+    "",
+    "",
+    "往罗山路方向：平均6分"
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往嘉定北/花桥方向：平均6分",
+   "cell3": "往嘉定新城方向：平均2分30秒",
+   "cell4": "",
+   "cell5": "",
+   "cell6": "往罗山路方向：平均6分"
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "其余时段",
+    "",
+    "10分～12分",
+    "5分～7分",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    420
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "10分～12分",
+   "cell3": "5分～7分",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "",
+    "",
+    "嘉定北～嘉定新城",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "嘉定北～嘉定新城",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "",
+    "",
+    "花桥～嘉定新城",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "花桥～嘉定新城",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "高峰时段",
+    "8:00～20:00",
+    "平均10分",
+    "平均5分",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "高峰时段",
+   "cell1": "8:00～20:00",
+   "cell2": "平均10分",
+   "cell3": "平均5分",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 11,
+   "line_source": "score",
+   "line_scores": {
+    "11": {
+     "score": 7.5,
+     "range_hits": [
+      "嘉定北～嘉定新城",
+      "花桥～嘉定新城"
+     ],
+     "single_hits": [
+      "三林",
+      "南翔",
+      "嘉定北",
+      "嘉定新城",
+      "罗山路",
+      "花桥",
+      "迪士尼"
+     ]
+    },
+    "16": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "罗山路"
+     ]
+    }
+   },
+   "day_group": "周六、周日",
+   "cells": [
+    "其余时段",
+    "",
+    "10分～12分",
+    "6分～8分",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    480
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "10分～12分",
+   "cell3": "6分～8分",
+   "cell4": "",
+   "cell5": "",
+   "cell6": ""
+  },
+  {
+   "line": 12,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "金海路"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "12": {
+     "score": 8.0,
+     "range_hits": [
+      "七莘路～虹梅路",
+      "巨峰路～金海路",
+      "虹梅路～巨峰路"
+     ],
+     "single_hits": [
+      "七莘路",
+      "巨峰路",
+      "虹梅路",
+      "金海路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "七莘路～虹梅路",
+    "虹梅路～巨峰路",
+    "巨峰路～金海路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "七莘路～虹梅路",
+   "cell3": "虹梅路～巨峰路",
+   "cell4": "巨峰路～金海路"
+  },
+  {
+   "line": 12,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "金海路"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "12": {
+     "score": 8.0,
+     "range_hits": [
+      "七莘路～虹梅路",
+      "巨峰路～金海路",
+      "虹梅路～巨峰路"
+     ],
+     "single_hits": [
+      "七莘路",
+      "巨峰路",
+      "虹梅路",
+      "金海路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "早高峰",
+    "7:30～9:30",
+    "平均5分30秒",
+    "平均2分45秒",
+    "平均5分30秒"
+   ],
+   "interval_min_sec": [
+    330,
+    330
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:30～9:30",
+   "cell2": "平均5分30秒",
+   "cell3": "平均2分45秒",
+   "cell4": "平均5分30秒"
+  },
+  {
+   "line": 12,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "金海路"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "12": {
+     "score": 8.0,
+     "range_hits": [
+      "七莘路～虹梅路",
+      "巨峰路～金海路",
+      "虹梅路～巨峰路"
+     ],
+     "single_hits": [
+      "七莘路",
+      "巨峰路",
+      "虹梅路",
+      "金海路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "平峰",
+    "9:30～16:30",
+    "平均7分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    420,
+    420
+   ],
+   "cell0": "平峰",
+   "cell1": "9:30～16:30",
+   "cell2": "平均7分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 12,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "金海路"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "12": {
+     "score": 8.0,
+     "range_hits": [
+      "七莘路～虹梅路",
+      "巨峰路～金海路",
+      "虹梅路～巨峰路"
+     ],
+     "single_hits": [
+      "七莘路",
+      "巨峰路",
+      "虹梅路",
+      "金海路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "晚高峰",
+    "16:30～20:00",
+    "平均7分30秒",
+    "平均3分45秒",
+    "平均7分30秒"
+   ],
+   "interval_min_sec": [
+    450,
+    450
+   ],
+   "cell0": "晚高峰",
+   "cell1": "16:30～20:00",
+   "cell2": "平均7分30秒",
+   "cell3": "平均3分45秒",
+   "cell4": "平均7分30秒"
+  },
+  {
+   "line": 12,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "金海路"
+     ]
+    },
+    "6": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "巨峰路"
+     ]
+    },
+    "12": {
+     "score": 8.0,
+     "range_hits": [
+      "七莘路～虹梅路",
+      "巨峰路～金海路",
+      "虹梅路～巨峰路"
+     ],
+     "single_hits": [
+      "七莘路",
+      "巨峰路",
+      "虹梅路",
+      "金海路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "其余时段",
+    "",
+    "6分～9分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    540
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "6分～9分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 5.5,
+     "range_hits": [
+      "华鹏路～张江路",
+      "金运路～华鹏路"
+     ],
+     "single_hits": [
+      "华鹏路",
+      "张江路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "金运路～华鹏路",
+    "华鹏路～张江路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "金运路～华鹏路",
+   "cell3": "华鹏路～张江路"
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 5.5,
+     "range_hits": [
+      "华鹏路～张江路",
+      "金运路～华鹏路"
+     ],
+     "single_hits": [
+      "华鹏路",
+      "张江路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "早高峰",
+    "7:30～9:30",
+    "平均2分45秒",
+    "平均5分30秒"
+   ],
+   "interval_min_sec": [
+    330,
+    330
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:30～9:30",
+   "cell2": "平均2分45秒",
+   "cell3": "平均5分30秒"
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 5.5,
+     "range_hits": [
+      "华鹏路～张江路",
+      "金运路～华鹏路"
+     ],
+     "single_hits": [
+      "华鹏路",
+      "张江路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "平峰",
+    "9:30～17:00",
+    "平均7分",
+    ""
+   ],
+   "interval_min_sec": [
+    420,
+    420
+   ],
+   "cell0": "平峰",
+   "cell1": "9:30～17:00",
+   "cell2": "平均7分",
+   "cell3": ""
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 5.5,
+     "range_hits": [
+      "华鹏路～张江路",
+      "金运路～华鹏路"
+     ],
+     "single_hits": [
+      "华鹏路",
+      "张江路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "晚高峰",
+    "17:00～19:30",
+    "平均3分",
+    "平均6分"
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～19:30",
+   "cell2": "平均3分",
+   "cell3": "平均6分"
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 5.5,
+     "range_hits": [
+      "华鹏路～张江路",
+      "金运路～华鹏路"
+     ],
+     "single_hits": [
+      "华鹏路",
+      "张江路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其余时段",
+    "",
+    "6分～10分",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    600
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "6分～10分",
+   "cell3": ""
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 3.0,
+     "range_hits": [
+      "金运路～张江路"
+     ],
+     "single_hits": [
+      "张江路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "金运路～张江路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "金运路～张江路"
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 3.0,
+     "range_hits": [
+      "金运路～张江路"
+     ],
+     "single_hits": [
+      "张江路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "高峰",
+    "8:30～20:30",
+    "平均6分"
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "高峰",
+   "cell1": "8:30～20:30",
+   "cell2": "平均6分"
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 3.0,
+     "range_hits": [
+      "金运路～张江路"
+     ],
+     "single_hits": [
+      "张江路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "其余时段",
+    "",
+    "6分～10分"
+   ],
+   "interval_min_sec": [
+    360,
+    600
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "6分～10分"
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 3.0,
+     "range_hits": [
+      "金运路～华鹏路"
+     ],
+     "single_hits": [
+      "华鹏路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "",
+   "cells": [
+    "",
+    "",
+    "金运路～华鹏路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "金运路～华鹏路"
+  },
+  {
+   "line": 13,
+   "line_source": "score",
+   "line_scores": {
+    "13": {
+     "score": 3.0,
+     "range_hits": [
+      "金运路～华鹏路"
+     ],
+     "single_hits": [
+      "华鹏路",
+      "金运路"
+     ]
+    }
+   },
+   "day_group": "",
+   "cells": [
+    "延时运营",
+    "22:30～运营结束",
+    "15分～20分"
+   ],
+   "interval_min_sec": [
+    900,
+    1200
+   ],
+   "cell0": "延时运营",
+   "cell1": "22:30～运营结束",
+   "cell2": "15分～20分"
+  },
+  {
+   "line": 16,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "16": {
+     "score": 3.0,
+     "range_hits": [
+      "龙阳路～滴水湖"
+     ],
+     "single_hits": [
+      "滴水湖",
+      "龙阳路"
+     ]
+    }
+   },
+   "day_group": "周一~周五",
+   "cells": [
+    "",
+    "",
+    "龙阳路 ~ 滴水湖",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "龙阳路 ~ 滴水湖",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 16,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "16": {
+     "score": 3.0,
+     "range_hits": [
+      "龙阳路～滴水湖"
+     ],
+     "single_hits": [
+      "滴水湖",
+      "龙阳路"
+     ]
+    }
+   },
+   "day_group": "周一~周五",
+   "cells": [
+    "早高峰",
+    "7:30～10:30",
+    "平均3分30秒",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    210,
+    210
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:30～10:30",
+   "cell2": "平均3分30秒",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 16,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "16": {
+     "score": 3.0,
+     "range_hits": [
+      "龙阳路～滴水湖"
+     ],
+     "single_hits": [
+      "滴水湖",
+      "龙阳路"
+     ]
+    }
+   },
+   "day_group": "周一~周五",
+   "cells": [
+    "平峰",
+    "10:30~16:30",
+    "平均7分30秒",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    450,
+    450
+   ],
+   "cell0": "平峰",
+   "cell1": "10:30~16:30",
+   "cell2": "平均7分30秒",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 16,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "16": {
+     "score": 3.0,
+     "range_hits": [
+      "龙阳路～滴水湖"
+     ],
+     "single_hits": [
+      "滴水湖",
+      "龙阳路"
+     ]
+    }
+   },
+   "day_group": "周一~周五",
+   "cells": [
+    "晚高峰",
+    "16:30~21:30",
+    "平均4分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    240,
+    240
+   ],
+   "cell0": "晚高峰",
+   "cell1": "16:30~21:30",
+   "cell2": "平均4分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 16,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "18": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "龙阳路"
+     ]
+    },
+    "16": {
+     "score": 3.0,
+     "range_hits": [
+      "龙阳路～滴水湖"
+     ],
+     "single_hits": [
+      "滴水湖",
+      "龙阳路"
+     ]
+    }
+   },
+   "day_group": "周一~周五",
+   "cells": [
+    "其余时段",
+    "8分～12分",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    480,
+    720
+   ],
+   "cell0": "其余时段",
+   "cell1": "8分～12分",
+   "cell2": "",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 17,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 7.5,
+     "range_hits": [
+      "淀山湖大道～虹桥火车",
+      "西岑～淀山湖大道",
+      "西岑～虹桥火车"
+     ],
+     "single_hits": [
+      "淀山湖大道",
+      "虹桥火车",
+      "西岑"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "西岑～淀山湖大道",
+    "淀山湖大道～虹桥火车站"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "西岑～淀山湖大道",
+   "cell3": "淀山湖大道～虹桥火车站"
+  },
+  {
+   "line": 17,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 7.5,
+     "range_hits": [
+      "淀山湖大道～虹桥火车",
+      "西岑～淀山湖大道",
+      "西岑～虹桥火车"
+     ],
+     "single_hits": [
+      "淀山湖大道",
+      "虹桥火车",
+      "西岑"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "早高峰",
+    "7:00～9:30",
+    "平均6分",
+    "平均3分"
+   ],
+   "interval_min_sec": [
+    180,
+    180
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:00～9:30",
+   "cell2": "平均6分",
+   "cell3": "平均3分"
+  },
+  {
+   "line": 17,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 7.5,
+     "range_hits": [
+      "淀山湖大道～虹桥火车",
+      "西岑～淀山湖大道",
+      "西岑～虹桥火车"
+     ],
+     "single_hits": [
+      "淀山湖大道",
+      "虹桥火车",
+      "西岑"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "平峰",
+    "9:30～17:00",
+    "平均10分",
+    ""
+   ],
+   "interval_min_sec": [
+    600,
+    600
+   ],
+   "cell0": "平峰",
+   "cell1": "9:30～17:00",
+   "cell2": "平均10分",
+   "cell3": ""
+  },
+  {
+   "line": 17,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 7.5,
+     "range_hits": [
+      "淀山湖大道～虹桥火车",
+      "西岑～淀山湖大道",
+      "西岑～虹桥火车"
+     ],
+     "single_hits": [
+      "淀山湖大道",
+      "虹桥火车",
+      "西岑"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "晚高峰",
+    "17:00～20:00",
+    "平均8分",
+    "平均4分"
+   ],
+   "interval_min_sec": [
+    240,
+    240
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～20:00",
+   "cell2": "平均8分",
+   "cell3": "平均4分"
+  },
+  {
+   "line": 17,
+   "line_source": "score",
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 7.5,
+     "range_hits": [
+      "淀山湖大道～虹桥火车",
+      "西岑～淀山湖大道",
+      "西岑～虹桥火车"
+     ],
+     "single_hits": [
+      "淀山湖大道",
+      "虹桥火车",
+      "西岑"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "其余时段",
+    "",
+    "8～11分",
+    ""
+   ],
+   "interval_min_sec": [
+    660,
+    660
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "8～11分",
+   "cell3": ""
+  },
+  {
+   "line": 41,
+   "line_source": "score",
+   "line_scores": {
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 3.0,
+     "range_hits": [
+      "沈杜公路～汇臻路"
+     ],
+     "single_hits": [
+      "汇臻路",
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "沈杜公路～汇臻路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "沈杜公路～汇臻路"
+  },
+  {
+   "line": 41,
+   "line_source": "score",
+   "line_scores": {
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 3.0,
+     "range_hits": [
+      "沈杜公路～汇臻路"
+     ],
+     "single_hits": [
+      "汇臻路",
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "早高峰",
+    "7:00～9:00",
+    "平均4分15秒"
+   ],
+   "interval_min_sec": [
+    255,
+    255
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:00～9:00",
+   "cell2": "平均4分15秒"
+  },
+  {
+   "line": 41,
+   "line_source": "score",
+   "line_scores": {
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 3.0,
+     "range_hits": [
+      "沈杜公路～汇臻路"
+     ],
+     "single_hits": [
+      "汇臻路",
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "平峰",
+    "9:00～18:00",
+    "平均10分"
+   ],
+   "interval_min_sec": [
+    600,
+    600
+   ],
+   "cell0": "平峰",
+   "cell1": "9:00～18:00",
+   "cell2": "平均10分"
+  },
+  {
+   "line": 41,
+   "line_source": "score",
+   "line_scores": {
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 3.0,
+     "range_hits": [
+      "沈杜公路～汇臻路"
+     ],
+     "single_hits": [
+      "汇臻路",
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "晚高峰",
+    "18:00～20:00",
+    "平均5分"
+   ],
+   "interval_min_sec": [
+    300,
+    300
+   ],
+   "cell0": "晚高峰",
+   "cell1": "18:00～20:00",
+   "cell2": "平均5分"
+  },
+  {
+   "line": 41,
+   "line_source": "score",
+   "line_scores": {
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 3.0,
+     "range_hits": [
+      "沈杜公路～汇臻路"
+     ],
+     "single_hits": [
+      "汇臻路",
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其余时段",
+    "",
+    "平均10分"
+   ],
+   "interval_min_sec": [
+    600,
+    600
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "平均10分"
+  },
+  {
+   "line": 41,
+   "line_source": "score",
+   "line_scores": {
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 3.0,
+     "range_hits": [
+      "沈杜公路～汇臻路"
+     ],
+     "single_hits": [
+      "汇臻路",
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "",
+    "",
+    "沈杜公路～汇臻路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "沈杜公路～汇臻路"
+  },
+  {
+   "line": 41,
+   "line_source": "score",
+   "line_scores": {
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 3.0,
+     "range_hits": [
+      "沈杜公路～汇臻路"
+     ],
+     "single_hits": [
+      "汇臻路",
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "高峰",
+    "7:00～20:00",
+    "平均10分"
+   ],
+   "interval_min_sec": [
+    600,
+    600
+   ],
+   "cell0": "高峰",
+   "cell1": "7:00～20:00",
+   "cell2": "平均10分"
+  },
+  {
+   "line": 41,
+   "line_source": "score",
+   "line_scores": {
+    "8": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "沈杜公路"
+     ]
+    },
+    "41": {
+     "score": 3.0,
+     "range_hits": [
+      "沈杜公路～汇臻路"
+     ],
+     "single_hits": [
+      "汇臻路",
+      "沈杜公路"
+     ]
+    }
+   },
+   "day_group": "周六、周日（双休日）",
+   "cells": [
+    "其余时段",
+    "",
+    "平均10分"
+   ],
+   "interval_min_sec": [
+    600,
+    600
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "平均10分"
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 3.0,
+     "range_hits": [
+      "航头～御桥"
+     ],
+     "single_hits": [
+      "御桥",
+      "航头"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "御桥"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "航头～御桥",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "航头～御桥",
+   "cell3": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 3.0,
+     "range_hits": [
+      "航头～御桥"
+     ],
+     "single_hits": [
+      "御桥",
+      "航头"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "御桥"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "早高峰",
+    "7:00～9:00",
+    "平均平均6分",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "早高峰",
+   "cell1": "7:00～9:00",
+   "cell2": "平均平均6分",
+   "cell3": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 3.0,
+     "range_hits": [
+      "航头～御桥"
+     ],
+     "single_hits": [
+      "御桥",
+      "航头"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "御桥"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "平峰",
+    "9:00～17:00",
+    "平均8分",
+    ""
+   ],
+   "interval_min_sec": [
+    480,
+    480
+   ],
+   "cell0": "平峰",
+   "cell1": "9:00～17:00",
+   "cell2": "平均8分",
+   "cell3": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 3.0,
+     "range_hits": [
+      "航头～御桥"
+     ],
+     "single_hits": [
+      "御桥",
+      "航头"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "御桥"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "晚高峰",
+    "17:00～19:00",
+    "平均6分",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～19:00",
+   "cell2": "平均6分",
+   "cell3": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 3.0,
+     "range_hits": [
+      "航头～御桥"
+     ],
+     "single_hits": [
+      "御桥",
+      "航头"
+     ]
+    },
+    "11": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "御桥"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "其余时段",
+    "",
+    "8分～10分",
+    ""
+   ],
+   "interval_min_sec": [
+    480,
+    600
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "8分～10分",
+   "cell3": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 8.0,
+     "range_hits": [
+      "沈梅路～长江南路",
+      "航头～沈梅路",
+      "长江南路～康文路"
+     ],
+     "single_hits": [
+      "康文路",
+      "沈梅路",
+      "航头",
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "航头 ~ 沈梅路",
+    "",
+    "沈梅路 ~ 长江南路",
+    "",
+    "长江南路～康文路",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "航头 ~ 沈梅路",
+   "cell3": "",
+   "cell4": "沈梅路 ~ 长江南路",
+   "cell5": "",
+   "cell6": "长江南路～康文路",
+   "cell7": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 8.0,
+     "range_hits": [
+      "沈梅路～长江南路",
+      "航头～沈梅路",
+      "长江南路～康文路"
+     ],
+     "single_hits": [
+      "康文路",
+      "沈梅路",
+      "航头",
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "",
+    "",
+    "往长江南路方向：平均2分45秒",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    165,
+    165
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "",
+   "cell3": "",
+   "cell4": "往长江南路方向：平均2分45秒",
+   "cell5": "",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 8.0,
+     "range_hits": [
+      "沈梅路～长江南路",
+      "航头～沈梅路",
+      "长江南路～康文路"
+     ],
+     "single_hits": [
+      "康文路",
+      "沈梅路",
+      "航头",
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "",
+    "",
+    "往沈梅路方向：平均3分",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    180,
+    180
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "",
+   "cell3": "",
+   "cell4": "往沈梅路方向：平均3分",
+   "cell5": "",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 8.0,
+     "range_hits": [
+      "沈梅路～长江南路",
+      "航头～沈梅路",
+      "长江南路～康文路"
+     ],
+     "single_hits": [
+      "康文路",
+      "沈梅路",
+      "航头",
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "平峰",
+    "9:00～17:00",
+    "平均8分",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    480,
+    480
+   ],
+   "cell0": "平峰",
+   "cell1": "9:00～17:00",
+   "cell2": "平均8分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 8.0,
+     "range_hits": [
+      "沈梅路～长江南路",
+      "航头～沈梅路",
+      "长江南路～康文路"
+     ],
+     "single_hits": [
+      "康文路",
+      "沈梅路",
+      "航头",
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "晚高峰",
+    "17:00～19:10",
+    "平均7分",
+    "",
+    "平均3分30秒",
+    "",
+    "平均4分40秒",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    280,
+    280
+   ],
+   "cell0": "晚高峰",
+   "cell1": "17:00～19:10",
+   "cell2": "平均7分",
+   "cell3": "",
+   "cell4": "平均3分30秒",
+   "cell5": "",
+   "cell6": "平均4分40秒",
+   "cell7": ""
+  },
+  {
+   "line": 18,
+   "line_source": "score",
+   "line_scores": {
+    "18": {
+     "score": 8.0,
+     "range_hits": [
+      "沈梅路～长江南路",
+      "航头～沈梅路",
+      "长江南路～康文路"
+     ],
+     "single_hits": [
+      "康文路",
+      "沈梅路",
+      "航头",
+      "长江南路"
+     ]
+    },
+    "3": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "长江南路"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "其余时段",
+    "",
+    "7分～13分",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    420,
+    780
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "7分～13分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 15,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "顾村公园"
+     ]
+    },
+    "15": {
+     "score": 8.0,
+     "range_hits": [
+      "双柏路～古浪路",
+      "古浪路～顾村公园",
+      "紫竹高新区～双柏路"
+     ],
+     "single_hits": [
+      "双柏路",
+      "古浪路",
+      "紫竹高新区",
+      "顾村公园"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "紫竹高新区～双柏路",
+    "",
+    "双柏路～古浪路",
+    "",
+    "古浪路～顾村公园",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "紫竹高新区～双柏路",
+   "cell3": "",
+   "cell4": "双柏路～古浪路",
+   "cell5": "",
+   "cell6": "古浪路～顾村公园",
+   "cell7": ""
+  },
+  {
+   "line": 15,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "顾村公园"
+     ]
+    },
+    "15": {
+     "score": 8.0,
+     "range_hits": [
+      "双柏路～古浪路",
+      "古浪路～顾村公园",
+      "紫竹高新区～双柏路"
+     ],
+     "single_hits": [
+      "双柏路",
+      "古浪路",
+      "紫竹高新区",
+      "顾村公园"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "往双柏路方向：6分～7分30秒",
+    "",
+    "往古浪路方向：3分～3分40秒",
+    "",
+    "往顾村公园方向：3分～7分20秒",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    180,
+    440
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往双柏路方向：6分～7分30秒",
+   "cell3": "",
+   "cell4": "往古浪路方向：3分～3分40秒",
+   "cell5": "",
+   "cell6": "往顾村公园方向：3分～7分20秒",
+   "cell7": ""
+  },
+  {
+   "line": 15,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "顾村公园"
+     ]
+    },
+    "15": {
+     "score": 8.0,
+     "range_hits": [
+      "双柏路～古浪路",
+      "古浪路～顾村公园",
+      "紫竹高新区～双柏路"
+     ],
+     "single_hits": [
+      "双柏路",
+      "古浪路",
+      "紫竹高新区",
+      "顾村公园"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "",
+    "",
+    "往紫竹高新区方向：平均7分30秒",
+    "",
+    "往双柏路方向：平均3分45秒",
+    "",
+    "往古浪路方向：平均3分45秒",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    225,
+    225
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往紫竹高新区方向：平均7分30秒",
+   "cell3": "",
+   "cell4": "往双柏路方向：平均3分45秒",
+   "cell5": "",
+   "cell6": "往古浪路方向：平均3分45秒",
+   "cell7": ""
+  },
+  {
+   "line": 15,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "顾村公园"
+     ]
+    },
+    "15": {
+     "score": 8.0,
+     "range_hits": [
+      "双柏路～古浪路",
+      "古浪路～顾村公园",
+      "紫竹高新区～双柏路"
+     ],
+     "single_hits": [
+      "双柏路",
+      "古浪路",
+      "紫竹高新区",
+      "顾村公园"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "平峰",
+    "9:20～16:30",
+    "平均8分",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    480,
+    480
+   ],
+   "cell0": "平峰",
+   "cell1": "9:20～16:30",
+   "cell2": "平均8分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 15,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "顾村公园"
+     ]
+    },
+    "15": {
+     "score": 8.0,
+     "range_hits": [
+      "双柏路～古浪路",
+      "古浪路～顾村公园",
+      "紫竹高新区～双柏路"
+     ],
+     "single_hits": [
+      "双柏路",
+      "古浪路",
+      "紫竹高新区",
+      "顾村公园"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "晚高峰",
+    "16:30～20:00",
+    "平均9分",
+    "",
+    "平均4分30秒",
+    "",
+    "平均6分",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    360,
+    360
+   ],
+   "cell0": "晚高峰",
+   "cell1": "16:30～20:00",
+   "cell2": "平均9分",
+   "cell3": "",
+   "cell4": "平均4分30秒",
+   "cell5": "",
+   "cell6": "平均6分",
+   "cell7": ""
+  },
+  {
+   "line": 15,
+   "line_source": "score",
+   "line_scores": {
+    "7": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "顾村公园"
+     ]
+    },
+    "15": {
+     "score": 8.0,
+     "range_hits": [
+      "双柏路～古浪路",
+      "古浪路～顾村公园",
+      "紫竹高新区～双柏路"
+     ],
+     "single_hits": [
+      "双柏路",
+      "古浪路",
+      "紫竹高新区",
+      "顾村公园"
+     ]
+    }
+   },
+   "day_group": "周一～周五",
+   "cells": [
+    "其余时段",
+    "",
+    "5分～12分",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    720
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "5分～12分",
+   "cell3": "",
+   "cell4": "",
+   "cell5": "",
+   "cell6": "",
+   "cell7": ""
+  },
+  {
+   "line": 14,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "蓝天路"
+     ]
+    },
+    "14": {
+     "score": 8.0,
+     "range_hits": [
+      "封浜～真新新村",
+      "真新新村～蓝天路",
+      "蓝天路～桂桥路"
+     ],
+     "single_hits": [
+      "封浜",
+      "桂桥路",
+      "真新新村",
+      "蓝天路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "封浜～真新新村",
+    "真新新村～蓝天路",
+    "蓝天路～桂桥路"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "封浜～真新新村",
+   "cell3": "真新新村～蓝天路",
+   "cell4": "蓝天路～桂桥路"
+  },
+  {
+   "line": 14,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "蓝天路"
+     ]
+    },
+    "14": {
+     "score": 8.0,
+     "range_hits": [
+      "封浜～真新新村",
+      "真新新村～蓝天路",
+      "蓝天路～桂桥路"
+     ],
+     "single_hits": [
+      "封浜",
+      "桂桥路",
+      "真新新村",
+      "蓝天路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往真新新村方向：平均6分",
+    "往蓝天路方向：平均3分",
+    "往桂桥路方向：平均6分40秒"
+   ],
+   "interval_min_sec": [
+    400,
+    400
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往真新新村方向：平均6分",
+   "cell3": "往蓝天路方向：平均3分",
+   "cell4": "往桂桥路方向：平均6分40秒"
+  },
+  {
+   "line": 14,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "蓝天路"
+     ]
+    },
+    "14": {
+     "score": 8.0,
+     "range_hits": [
+      "封浜～真新新村",
+      "真新新村～蓝天路",
+      "蓝天路～桂桥路"
+     ],
+     "single_hits": [
+      "封浜",
+      "桂桥路",
+      "真新新村",
+      "蓝天路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "",
+    "",
+    "往封浜方向：平均6分40秒",
+    "往真新新村方向：平均3分20秒",
+    "往蓝天路方向：平均6分40秒"
+   ],
+   "interval_min_sec": [
+    400,
+    400
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "往封浜方向：平均6分40秒",
+   "cell3": "往真新新村方向：平均3分20秒",
+   "cell4": "往蓝天路方向：平均6分40秒"
+  },
+  {
+   "line": 14,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "蓝天路"
+     ]
+    },
+    "14": {
+     "score": 8.0,
+     "range_hits": [
+      "封浜～真新新村",
+      "真新新村～蓝天路",
+      "蓝天路～桂桥路"
+     ],
+     "single_hits": [
+      "封浜",
+      "桂桥路",
+      "真新新村",
+      "蓝天路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "平峰",
+    "9:30～16:40",
+    "平均8分30秒",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    510,
+    510
+   ],
+   "cell0": "平峰",
+   "cell1": "9:30～16:40",
+   "cell2": "平均8分30秒",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 14,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "蓝天路"
+     ]
+    },
+    "14": {
+     "score": 8.0,
+     "range_hits": [
+      "封浜～真新新村",
+      "真新新村～蓝天路",
+      "蓝天路～桂桥路"
+     ],
+     "single_hits": [
+      "封浜",
+      "桂桥路",
+      "真新新村",
+      "蓝天路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "晚高峰",
+    "16:40～20:00",
+    "平均8分",
+    "平均4分",
+    "平均8分"
+   ],
+   "interval_min_sec": [
+    480,
+    480
+   ],
+   "cell0": "晚高峰",
+   "cell1": "16:40～20:00",
+   "cell2": "平均8分",
+   "cell3": "平均4分",
+   "cell4": "平均8分"
+  },
+  {
+   "line": 14,
+   "line_source": "score",
+   "line_scores": {
+    "9": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "蓝天路"
+     ]
+    },
+    "14": {
+     "score": 8.0,
+     "range_hits": [
+      "封浜～真新新村",
+      "真新新村～蓝天路",
+      "蓝天路～桂桥路"
+     ],
+     "single_hits": [
+      "封浜",
+      "桂桥路",
+      "真新新村",
+      "蓝天路"
+     ]
+    }
+   },
+   "day_group": "周一～周五（工作日）",
+   "cells": [
+    "其余时段",
+    "",
+    "5分～12分",
+    "",
+    ""
+   ],
+   "interval_min_sec": [
+    300,
+    720
+   ],
+   "cell0": "其余时段",
+   "cell1": "",
+   "cell2": "5分～12分",
+   "cell3": "",
+   "cell4": ""
+  },
+  {
+   "line": 51,
+   "line_source": "score",
+   "line_scores": {
+    "51": {
+     "score": 3.0,
+     "range_hits": [
+      "虹桥2号航站楼～浦东1号2号航站楼"
+     ],
+     "single_hits": [
+      "浦东1号2号航站楼",
+      "虹桥2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周一～周日",
+   "cells": [
+    "",
+    "",
+    "虹桥2号航站楼～浦东1号2号航站楼"
+   ],
+   "cell0": "",
+   "cell1": "",
+   "cell2": "虹桥2号航站楼～浦东1号2号航站楼"
+  },
+  {
+   "line": 51,
+   "line_source": "score",
+   "line_scores": {
+    "51": {
+     "score": 3.0,
+     "range_hits": [
+      "虹桥2号航站楼～浦东1号2号航站楼"
+     ],
+     "single_hits": [
+      "浦东1号2号航站楼",
+      "虹桥2号航站楼"
+     ]
+    }
+   },
+   "day_group": "周一～周日",
+   "cells": [
+    "全天",
+    "",
+    "平均15分"
+   ],
+   "interval_min_sec": [
+    900,
+    900
+   ],
+   "cell0": "全天",
+   "cell1": "",
+   "cell2": "平均15分"
+  }
+ ],
+ "special_tables": [
+  {
+   "grid": [
+    [
+     "",
+     "途经上下客站",
+     "",
+     "途经下客站",
+     "终点站"
+    ],
+    [
+     "",
+     "虹桥火车站",
+     "虹桥2号航站楼",
+     "",
+     ""
+    ],
+    [
+     "第一班",
+     "23:04",
+     "23:06",
+     "",
+     ""
+    ],
+    [
+     "第二班",
+     "23:30",
+     "23:32",
+     "",
+     ""
+    ]
+   ],
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥2号航站楼"
+     ]
+    }
+   }
+  },
+  {
+   "grid": [
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "途经下客站",
+     "",
+     "终点站",
+     ""
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "",
+     "虹桥火车站（周日-周四）",
+     "",
+     "虹桥2号航站楼（周日-周四）",
+     "虹桥1号航站楼（周日-周四）",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "第一班",
+     "",
+     "22:45",
+     "22:46",
+     "22:49",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "第二班",
+     "",
+     "23:00",
+     "23:01",
+     "23:04",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "line_scores": {
+    "10": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "2": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "17": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥火车"
+     ]
+    },
+    "51": {
+     "score": 0.5,
+     "range_hits": [],
+     "single_hits": [
+      "虹桥2号航站楼"
+     ]
+    }
+   }
+  }
+ ]
+}

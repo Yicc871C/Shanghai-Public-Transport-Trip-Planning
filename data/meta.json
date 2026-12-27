@@ -1,0 +1,1 @@
+{"stations": 409, "nodes": 542, "ride_edges": 1042, "transfer_edges": 290, "lines": 22, "pois": 5082, "missing_transfer": ["浦东1号2号航站楼(2/机场联络线)", "浦东1号2号航站楼(2/磁浮)", "虹桥2号航站楼(2/机场联络线)", "龙阳路(2/磁浮)"], "generated": "build_data.py"}
